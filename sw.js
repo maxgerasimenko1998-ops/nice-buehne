@@ -1,7 +1,7 @@
 // Пульт «Bühne» Ludwig vom Warenausgang (11.12.2026), копия пульта INGE «Präsentation»: страница и записи живут в телефоне — пульт открывается и играет без интернета (14.11.2026).
 // Страница: сначала сеть (до 3 с, чтобы правки доезжали), иначе — сохранённая копия.
 // Записи: сначала из телефона (в адресе хеш текста ?h=…, новая озвучка = новый адрес), иначе из сети с сохранением.
-const KESH = 'nice-buehne-v1';
+const KESH = 'nice-buehne-v2';
 const STRANICA = new URL('./', self.registration.scope).href;
 
 self.addEventListener('install', () => self.skipWaiting());
